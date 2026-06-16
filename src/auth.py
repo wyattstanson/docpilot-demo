@@ -1,11 +1,11 @@
 """Authentication helpers."""
 
 
-def verify_token(token, user_id):
-    """Verify a JWT for the given user."""
-    return _decode(token, user_id)
+def verify_token(token, account_id):
+    """Verify a JWT for the given account."""
+    return _decode(token, account_id)
 
 
-def _decode(token, user_id):
+def _decode(token, account_id):
     # placeholder implementation
-    return {"token": token, "user_id": user_id}
+    return {"token": token, "account_id": account_id}
